@@ -12,4 +12,4 @@ Official update channel for **LipiVoice Pro**, the offline AI transcription soft
 
 LipiVoice Pro transcribes speech to text entirely offline, using a CPU-optimized AI engine — no GPU required and no audio uploaded to the cloud.
 
-Learn more in the [lipivoice-pro](https://github.com/trndggamers-ship-it/lipivoice-pro) repository.
+Learn more in the [lipivoice-pro](https://github.com/kaziabirdev/lipivoice-pro) repository.
